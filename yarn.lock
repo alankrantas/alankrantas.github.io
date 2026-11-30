@@ -319,10 +319,10 @@
   resolved "https://registry.yarnpkg.com/@sveltejs/adapter-static/-/adapter-static-4.0.1.tgz#1e0db2d52d22881a0d64252345766f1c0bf91a87"
   integrity sha512-svOU1OcBiJ9Kn1cdxHDmJIsBy1/iQe9STPvUFkO2/iinxPFS7r8fc9TiCaWWUgbrE+7ox6Bt4MURv3RPi7sunQ==
 
-"@sveltejs/kit@^3.4.0":
-  version "3.4.0"
-  resolved "https://registry.yarnpkg.com/@sveltejs/kit/-/kit-3.4.0.tgz#544ca0e04ad55f79974183882b8e922473b3e08e"
-  integrity sha512-0GBSN4rR/IptM40J5knl2lU/BFTP4U5mF+dXBE5VyHuBI5+bf/Zs3YzrAVKrqidZ9CRj9NUaHb0rxzFNkfUw6g==
+"@sveltejs/kit@^3.4.1":
+  version "3.4.1"
+  resolved "https://registry.yarnpkg.com/@sveltejs/kit/-/kit-3.4.1.tgz#0482bae67f24ba4b42fef29359b14f4cce83b0eb"
+  integrity sha512-AQwy6NVRJYPuMJdz27jehqD8o2u1wn3nyMV0+RqiZuLNSHqVkihfoHcjzI2295CUiAVJL8I1mK1bJxTWtTX1kg==
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.31"
     "@rolldown/pluginutils" "^1.0.1"
