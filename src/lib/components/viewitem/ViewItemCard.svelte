@@ -48,9 +48,9 @@
 				class="btn btn-info rounded-pill"
 				onclick={() => handleSetView(viewItem.viewName)}
 			>
-				<span class={`code ${innerWidth.current && innerWidth.current >= 768 ? 'h5' : 'h6'}`}
-					>View</span
-				>
+				<span class={`code ${innerWidth.current && innerWidth.current >= 768 ? 'h5' : 'h6'}`}>
+					View
+				</span>
 			</button>
 		</div>
 	</div>

@@ -66,13 +66,13 @@
 	<List list={skill} title="Competencies and Expertise" />
 </p>
 <p>
-	<span class="small justify"
-		>Note: for my related works and projects, see my <Link
+	<span class="small justify">
+		Note: for my related works and projects, see my <Link
 			url="/?view=work"
 			name="Portfolio"
 			self={true}
-		/> page.</span
-	>
+		/> page.
+	</span>
 </p>
 <p>
 	<br />

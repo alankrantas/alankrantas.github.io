@@ -24,7 +24,9 @@
 		<span
 			class={`${innerWidth.current && innerWidth.current >= 768 ? 'h5' : 'h6'} ${
 				selectedView === viewName ? 'fw-bold' : ''
-			}`}>{title}</span
+			}`}
 		>
+			{title}
+		</span>
 	</button>
 </li>
