@@ -1157,10 +1157,10 @@ source-map-js@^1.3.0:
   resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
   integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
-svelte-check@^4.8.1:
-  version "4.8.1"
-  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.8.1.tgz#4bb27ec507a2fdeff322781a6dedfd1806781801"
-  integrity sha512-+EYF9/vsTxIbJypB+1mFz1BU7hCPWphsk+Nl9Ox/x98I6lHvwIdeK6D0mNCUXl2U42BKIpycqvgLWVaMS7zOOg==
+svelte-check@^4.8.2:
+  version "4.8.2"
+  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.8.2.tgz#b666d97690ad5c67c1c7ce74af08363f07052041"
+  integrity sha512-4r+Oc1KGMGNdlZxOADANFc53Mlqp0mMqo4JCpgAN512EQQ/5HeCZYJLKpFFOc+lBTkBWSJ/zTJ/PhdciMXM2ZQ==
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.25"
     "@sveltejs/load-config" "^0.2.4"
