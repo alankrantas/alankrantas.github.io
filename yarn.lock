@@ -308,10 +308,10 @@
   resolved "https://registry.yarnpkg.com/@sveltejs/load-config/-/load-config-0.2.4.tgz#9f94d5ea5464df7c070d35343c988d703c39db6b"
   integrity sha512-7DhNT+Yc8xTaWsMpTRokkpr1WBuI/LGK2EI+s5m2f/5YkfP2IhRP6e6fzf3Q5CeuwFmBD64rNWxPPVdtCpcybQ==
 
-"@sveltejs/vite-plugin-svelte@^7.3.2":
-  version "7.3.3"
-  resolved "https://registry.yarnpkg.com/@sveltejs/vite-plugin-svelte/-/vite-plugin-svelte-7.3.3.tgz#50ba8b4cee7fe03be901c59ff0e80ed1e6442ce9"
-  integrity sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ==
+"@sveltejs/vite-plugin-svelte@^7.4.0":
+  version "7.4.0"
+  resolved "https://registry.yarnpkg.com/@sveltejs/vite-plugin-svelte/-/vite-plugin-svelte-7.4.0.tgz#a774ecb617df3f061514ed354241a142d95e6006"
+  integrity sha512-axdrLTE4UTT2j7DNJpinwn/ltwKsnwCd+16Bpk1QDrECqbnijL9PBxe4yBduXldJ8PmToGsp1lne+7gFMI+O8g==
   dependencies:
     obug "^3.0.0"
     vitefu "^1.1.2"
