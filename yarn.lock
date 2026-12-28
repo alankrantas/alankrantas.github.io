@@ -494,11 +494,6 @@ chokidar@^4.0.1:
   dependencies:
     readdirp "^4.0.1"
 
-clsx@^2.1.1:
-  version "2.1.1"
-  resolved "https://registry.yarnpkg.com/clsx/-/clsx-2.1.1.tgz#eed397c9fd8bd882bfb18deab7102049a2f32999"
-  integrity sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==
-
 cookie@^2.0.1:
   version "2.0.2"
   resolved "https://registry.yarnpkg.com/cookie/-/cookie-2.0.2.tgz#b2bedc2ea3bd858df56dbbed1d82c24a77a9471b"
@@ -1187,10 +1182,10 @@ svelte-eslint-parser@^1.10.1:
     postcss-selector-parser "^7.0.0"
     semver "^7.7.2"
 
-svelte@^5.61.1:
-  version "5.61.1"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.61.1.tgz#800643f38491584ab749db5c14102342f96c9608"
-  integrity sha512-2YU/U7NOZETqZwyug2CM/tGF361yMEq6XwRvs1pArKGUixpLTbPKUN8oFuDi26Vtzj0QDuullT3NEAuRW4j0FQ==
+svelte@^5.63.0:
+  version "5.63.0"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.63.0.tgz#559d264423a5a9cc11dcd3756b1ba526a4f87a0a"
+  integrity sha512-tCXMsu5zRW6DY8VEoHUhC+FQrrq9zNWW0/TijEaP4RJVYildSl2M5MwWtYyE+NPBS45/sI571jeT6OGDH5Ts5Q==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
@@ -1199,7 +1194,6 @@ svelte@^5.61.1:
     acorn "^8.18.0"
     aria-query "5.3.1"
     axobject-query "^4.1.0"
-    clsx "^2.1.1"
     devalue "^6.0.4"
     esm-env "^1.2.1"
     esrap "^2.4.2"
